@@ -8,6 +8,7 @@ export const profile = {
   github: "https://github.com/Joban33",
   linkedin: "https://www.linkedin.com/in/jobanpreet-singh-gill/",
   email: "jobanpreetsinghgill@gmail.com",
+  cv: "https://docs.google.com/document/d/1luNs_QifQpvAL2uhh_lKri1HqofHj6KQ/edit?usp=sharing&ouid=117388054506476161446&rtpof=true&sd=true",
 };
 
 export const navItems = [
@@ -16,6 +17,7 @@ export const navItems = [
   ["Notes", "research"],
   ["Journey", "achievements"],
   ["Credentials", "education"],
+  ["CV", "cv"],
   ["Contact", "contact"],
 ];
 
@@ -82,6 +84,20 @@ export const projects = [
     details:
       "A digital showcase studying precision mechanical watchmaking. Features multi-chapter editorial transitions, exploded 3D component layer views, technical specifications, and smooth interactive choreography.",
     tags: ["TypeScript", "Editorial UI", "Motion Choreography", "Vercel Live"],
+  },
+  {
+    index: "04",
+    date: "Cinematic Interaction Design",
+    title: "BLACKSIGNAL Protocol",
+    subtitle: "Hacker-Style Portfolio Interface",
+    image: "/assets/project-blacksignal.png",
+    repo: "https://github.com/Joban33/hacckker",
+    liveUrl: "https://hacckker.vercel.app",
+    summary:
+      "A scroll-driven, cinematic hacker-style portfolio experience with HUD-inspired design, terminal aesthetics, and smooth interactive choreography.",
+    details:
+      "An immersive security-themed digital experience featuring scroll-controlled page progression, fixed navigation with active section tracking, fluid hover reveals, and glitch-layer animations. Built with advanced motion libraries for smooth scroll interactions and precision timing.",
+    tags: ["React", "TypeScript", "GSAP", "Framer Motion", "Interactive UI", "Vercel Live"],
   },
 ];
 
@@ -187,11 +203,19 @@ export const backgroundCards = [
       },
       {
         text: "Python Skill Up — GeeksforGeeks & Nation SkillUp",
+        link: "https://drive.google.com/file/d/1cZkvVvADtM46PFW6eucvieYwYpcaaGBh/view?usp=drive_link",
       },
     ],
     result: "6 Verified Accreditations",
   },
 ];
+
+export const cvData = {
+  title: "Curriculum Vitae",
+  description: "Complete professional resume and career overview",
+  url: "https://docs.google.com/document/d/1luNs_QifQpvAL2uhh_lKri1HqofHj6KQ/edit?usp=sharing&ouid=117388054506476161446&rtpof=true&sd=true",
+  cta: "View Full CV",
+};
 
 export const contactItems = [
   {

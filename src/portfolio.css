@@ -1035,6 +1035,67 @@ ul {
   text-transform: uppercase;
 }
 
+/* CV Section */
+
+.cv-section {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  color: #f5f2ea;
+  padding: var(--section-space) var(--gutter);
+}
+
+.cv-section__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cv-section__content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 3rem;
+  padding: 2rem;
+  border: 1px solid rgba(245, 242, 234, 0.2);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.cv-section__content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgba(245, 242, 234, 0.8);
+}
+
+.cv-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #00ff00 0%, #00cc00 100%);
+  color: #000;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: fit-content;
+}
+
+.cv-button:hover {
+  background: linear-gradient(135deg, #00ff00 0%, #00dd00 100%);
+  transform: translateX(4px);
+  box-shadow: 0 8px 16px rgba(0, 255, 0, 0.3);
+}
+
+.cv-button svg {
+  transition: transform 0.3s ease;
+}
+
+.cv-button:hover svg {
+  transform: translateX(4px);
+}
+
 /* Contact */
 
 .contact-section {

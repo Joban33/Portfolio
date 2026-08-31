@@ -14,6 +14,7 @@ import {
 import {
   backgroundCards,
   contactItems,
+  cvData,
   milestones,
   navItems,
   profile,
@@ -505,6 +506,25 @@ export default function Portfolio() {
                 <p className="background-list__result">{card.result}</p>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section id="cv" className="cv-section section-space" data-section>
+          <div className="cv-section__container">
+            <SectionHeader index="07" eyebrow="CV" title="Curriculum Vitae" light={true} />
+            <div className="cv-section__content" data-motion="block">
+              <p>{cvData.description}</p>
+              <a
+                href={cvData.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cv-button"
+                data-motion="row"
+              >
+                {cvData.cta}
+                <ExternalLink aria-hidden="true" size={18} strokeWidth={1.5} />
+              </a>
+            </div>
           </div>
         </section>
 
