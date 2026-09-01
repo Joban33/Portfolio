@@ -78,7 +78,7 @@ export const projects = [
     subtitle: "The Anatomy of Precision Watchmaking",
     image: "/assets/project-aeternum.png",
     repo: "https://github.com/Joban33/Aeternum",
-    liveUrl: "https://aeternum.vercel.app",
+    liveUrl: "https://aeternum-sigma.vercel.app/",
     summary:
       "A high-craft interactive luxury horology digital experience exploring mechanical movement layers and exploded diagrams.",
     details:
